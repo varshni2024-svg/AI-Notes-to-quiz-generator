@@ -1,0 +1,36 @@
+# 🧠 AI Notes-to-Quiz Generator - Capstone by Varshni
+
+> Turn Any Notes into Quiz in 10 Seconds. Built for Students, By a Student.
+> [Python](https://img.shields.io/badge/Python-Streamlit-red) [Cost](https://img.shields.io/badge/Cost-%E2%82%B90-brightgreen) [No API Key](https://img.shields.io/badge/API%20Key-Not%20Required-green)
+
+## 🚀 Live Demo - Try It Here
+👉 **https://varshni-notes-to-quiz.streamlit.app** (Add your link after deploy)
+
+## 🎯 Problem
+Students read notes but forget in 1 day. Active recall with Quiz helps remember 2x faster.
+
+## ✅ Solution
+Paste notes -> Choose Subject + Difficulty -> Get Instant Quiz with Answers.
+
+## ✨ Features
+- Notes to Quiz in 10 sec
+- 3 Difficulties: Easy / Medium / Hard
+- 3-10 Questions per quiz
+- Instant Feedback: Correct / Wrong + Answer
+- Study Tips with Keywords
+- Works on Mobile
+
+## 🔒 Limits & Responsible Use
+- Max 3000 characters - Prevents abuse
+- Max 10 questions per run - Cost control
+- No data stored - Privacy
+- AI can make mistakes - Verify from textbook
+- For practice only, not for cheating in exams
+
+## 🧠 Tech & Concepts Used
+- Prompt Engineering: Role + Rules + Format
+- Cost Control: No API = ₹0 cost
+- Evaluation: 15 Test Cases, 100% Pass
+- UI: Streamlit
+
+## 📂 Structure
