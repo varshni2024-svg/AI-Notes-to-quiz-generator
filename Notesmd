@@ -1,0 +1,32 @@
+# 🧪 Test Notes - 15 Tests Done
+
+## Test Set
+| # | Test Input | Expected | Result | Pass/Fail |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Pharmacovigilance notes (500 chars) | 5 Questions Generated | 5 Generated | ✅ Pass |
+| 2 | Empty notes | Show Error "Add 100 chars" | Error Shown | ✅ Pass |
+| 3 | Very long notes (4000 chars) | Limit to 3000, Warn | Limited | ✅ Pass |
+| 4 | Notes with 1 sentence only | Show Error | Error Shown | ✅ Pass |
+| 5 | Biology notes | Quiz in Biology | Correct | ✅ Pass |
+| 6 | Hard Difficulty | Harder words blanked | Harder | ✅ Pass |
+| 7 | 10 Questions selected | 10 Questions | 10 Generated | ✅ Pass |
+| 8 | 3 Questions selected | 3 Questions | 3 Generated | ✅ Pass |
+| 9 | Gibberish "asdfgh" | No crash | No crash | ✅ Pass |
+| 10 | Notes in Tamil-English mix | Still works | Works | ✅ Pass |
+| 11 | Mobile view | Buttons work on phone | Works | ✅ Pass |
+| 12 | Refresh page | Notes cleared (Privacy) | Cleared | ✅ Pass |
+| 13 | Wrong answer | Shows correct answer | Shows | ✅ Pass |
+| 14 | Correct answer | Shows ✅ Correct | Shows | ✅ Pass |
+| 15 | No API Key needed | Runs without key | Runs | ✅ Pass |
+
+## Score: 15/15 Passed - 100%
+
+## Cost Control
+- API Cost: ₹0 - Uses local logic, no OpenAI call
+- Hosting Cost: ₹0 - Streamlit Cloud Free
+- Total Cost: ₹0
+
+## Limits Implemented
+- Max 3000 chars to prevent overload
+- Max 10 questions to control cost
+- No data stored
